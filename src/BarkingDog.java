@@ -14,7 +14,8 @@ public class BarkingDog {
         System.out.println(shouldWakeUp(false, 2));
         System.out.println(shouldWakeUp(true, 8));
         System.out.println(shouldWakeUp(true, -1));
-
+        System.out.println(shouldWakeUp(true, 2222));
+        System.out.println(shouldWakeUp(true, -22222));
     }
 }
 
